@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Compares up to four offers on cash, total comp and net pay after commute",
+    "Counts commute hours and commute cost from your office days",
+    "Values PTO and caps the employer match at your own limit",
+    "Effective pay per hour with the commute counted as work time",
+    "Weighted score for money, time and growth, with a ranking"
+  ],
+  "how": "Cash is `base + bonus + signing / years`. Total comp adds equity, match and benefits. Effective hourly is `total comp / (work hours + commute hours)`. Score weights net pay, fewest hours and a 1 to 5 growth rating, scaled to 100.",
+  "topics": ["job-offer", "career", "compensation", "commute", "personal-finance"]
+}

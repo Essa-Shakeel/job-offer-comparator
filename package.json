@@ -1,0 +1,14 @@
+{
+  "name": "job-offer-comparator",
+  "version": "1.0.0",
+  "description": "Compare job offers on total compensation, commute time and your real hourly pay.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/job-offer-comparator/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
